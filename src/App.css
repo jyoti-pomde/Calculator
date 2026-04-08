@@ -1,38 +1,69 @@
-.App {
-  text-align: center;
+body {
+  margin: 0;
+  background: black;
+  font-family: Arial, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.app {
+  height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: flex-end;
+}
+
+/* Display (Top Screen) */
+.screen {
   color: white;
+  font-size: 48px;
+  text-align: right;
+  padding: 20px;
+  min-height: 150px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
 }
 
-.App-link {
-  color: #61dafb;
+/* Buttons Grid */
+.pad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 15px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Base Button */
+button {
+  height: 70px;
+  border-radius: 10px; /* change from 50% to small radius */
+  border: none;
+  font-size: 22px;
+  background: #2b2b2b;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover effect (looks premium) */
+button:hover {
+  background: #3a3a3a;
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Top buttons (AC, etc) */
+.top {
+  background: #5c5c70;
+}
+
+/* Operators */
+.operator {
+  background: #7b6cff;
+}
+
+/* Equal button */
+.equal {
+  background: #b39ddb;
 }
